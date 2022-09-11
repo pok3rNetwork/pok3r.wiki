@@ -1,6 +1,6 @@
 Welcome to the pok3r wiki!
 
-# Directory
+# Folders
 
 > Having difficulty navigating the project? This should help
 
